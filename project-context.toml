@@ -1,5 +1,9 @@
 [project]
 name = "board-off-pilot"
 
+[github_project]
+owner = "jekelwork"
+number = 26
+
 [review]
 required_approvals = 0
